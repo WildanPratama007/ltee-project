@@ -1,1 +1,0 @@
-# ltee-project
